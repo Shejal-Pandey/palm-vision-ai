@@ -1,8 +1,8 @@
-<p align="center">
-  <img src="banner.png" alt="PalmVisionAI Banner" width="100%"/>
-</p>
-
 <h1 align="center">🔮 PalmVisionAI</h1>
+
+<img width="1727" height="996" alt="Screenshot 2026-02-11 at 12 41 39 AM" src="https://github.com/user-attachments/assets/3849f34d-26a0-48ae-81c8-cb7ad0f9d10f" />
+
+
 
 <p align="center">
   <strong>AI-Powered Palmistry • Soul Bond Reading • Mystical Intelligence</strong>
